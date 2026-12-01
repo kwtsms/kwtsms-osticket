@@ -24,7 +24,7 @@ All kwtSMS integrations: [kwtsms.com/integrations](https://www.kwtsms.com/integr
 ## Requirements
 
 - osTicket 1.18 (tested on 1.18.4), PHP 8.1 or later with curl and json.
-- A kwtSMS account with API access. [Free test account](https://www.kwtsms.com/cportal/signup/).
+- A kwtSMS account with API access. [Free test account](https://www.kwtsms.com/cportal/signup/?utm_source=osticket&utm_medium=readme&utm_campaign=integrations).
 
 ## Installation
 
